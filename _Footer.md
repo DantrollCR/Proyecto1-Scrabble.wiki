@@ -1,1 +1,0 @@
-Tecnológico de Costa Rica 

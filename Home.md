@@ -3,8 +3,8 @@
 ## Primer Semestre del 2019 
 ### Estudiantes:
 Daniel Acuña Mora - 2017109993  
-Josué Mata Rojas - 2014081222
-Andy Ramírez Fonseca - 2018132566
+Josué Mata Rojas - 2014081222  
+Andy Ramírez Fonseca - 2018132566  
 Valeria Ortiz León - 2018189602  
 ### Profesor: 
 Issac Ramírez.

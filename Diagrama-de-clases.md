@@ -1,1 +1,1 @@
-https://ibb.co/DWM9swL
+![](https://github.com/DantrollCR/Proyecto1-Scrabble/blob/master/UML1.PNG)

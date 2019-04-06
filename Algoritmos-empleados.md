@@ -1,4 +1,4 @@
-[Librería Json Utilizada:](https://github.com/nlohmann/json)
+[Librería Json Utilizada, por Nlohmann](https://github.com/nlohmann/json)
 
 ### Comparación de palabras:
 
